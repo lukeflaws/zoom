@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "version": "v1.0.0",
+    "id": "yourname.pause-lens",
+    "name": "Pause Lens",
+    "developer": "YourName",
+    "description": "Zoom and pan around the level while paused.",
+    "settings": {
+        "max-zoom": { "type": "float", "name": "Max Zoom", "default": 8.0, "min": 2.0, "max": 20.0 },
+        "scroll-step": { "type": "float", "name": "Scroll Zoom Speed", "default": 0.15, "min": 0.05, "max": 0.5 },
+        "show-button": { "type": "bool", "name": "Show Zoom Button", "default": true },
+        "toggle-menu": { "type": "keybind", "name": "Hide/Show Pause Menu", "default": "Home" }
+    }
+}
